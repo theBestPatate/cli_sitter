@@ -4,13 +4,6 @@
 
 ![demo](cli_sitter_demo.png)
 
-
-Does anyone know how to display a local image in markdown? I don't want to set up a webserver for that.
-
-I try the following in markdown, but it doesn't work:
-
-![image]
-
 Are you tired of having to manually walk through the abstrat syntax tree of your code? Do you wake up in a cold sweat wishing you could `cd` into a `for` loop?
 
 Welcome to **CLI Sitter**. It treats your Abstract Syntax Tree (AST) like a file system, because obviously, the best way to understand complex logic is to traverse it one node at a time with a simulated shell.
