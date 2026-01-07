@@ -1,0 +1,19 @@
+[project]
+name = "cli-sitter"
+version = "0.1.0"
+description = "Navigate your code's AST like it's a Unix filesystem. Because why not?"
+readme = "README.md"
+authors = [
+    { name = "theBestPatate", email = "jean-pierre.gninahophin@etu.univ-amu.fr" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "rich>=14.2.0",
+    "tree-sitter-language-pack>=0.13.0",
+]
+[project.scripts]
+cli-sitter = "cli_sitter.bundler:main"
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
